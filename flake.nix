@@ -22,10 +22,7 @@
               gopls
               websocat
             ];
-
-            GOPATH="/home/dan/Documents/go";
           };
-
         };
       });
 }
