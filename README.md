@@ -11,20 +11,39 @@ A WebSocket server that executes HTTP requests on a configurable polling interva
 - Multiple concurrent polling tasks per client
 - Start and stop polling tasks on demand
 
-## Build
+## Installation
 
+### With Nix Flakes
+
+Run directly without installing:
+```bash
+nix run github:danhab99/ws-poller
+```
+
+Install to your profile:
+```bash
+nix profile install github:danhab99/ws-poller
+```
+
+Or build locally:
+```bash
+nix build
+./result/bin/ws-poller
+```
+
+### With Go
+
+Build from source:
 ```bash
 go build -o ws-poller
 ```
 
-## Installation
-
+Install with Go:
 ```bash
 go install
 ```
 
 Or run directly:
-
 ```bash
 go run .
 ```

@@ -14,6 +14,15 @@
         lib = pkgs.lib;
 
       in {
+        packages = {
+          default = pkgs.buildGoModule {
+            pname = "ws-poller";
+            version = "0.1.0";
+            src = ./.;
+            vendorHash = "sha256-pQpattmS9VmO3ZIQUFn66az8GSmB4IvYhTTCFn6SUmo=";
+          };
+        };
+
         devShells = {
           default = pkgs.mkShell {
             packages = with pkgs; [
