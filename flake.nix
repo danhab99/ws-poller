@@ -19,7 +19,7 @@
             pname = "ws-poller";
             version = "0.1.0";
             src = ./.;
-            vendorHash = "sha256-pQpattmS9VmO3ZIQUFn66az8GSmB4IvYhTTCFn6SUmo=";
+            vendorHash = "sha256-iVGS9bvZ01AKuaFt1XLOKp6gW1NnPYTk0LoZzjsNmTg==";
           };
         };
 
